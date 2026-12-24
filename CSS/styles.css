@@ -1,0 +1,605 @@
+/* ===== 1. COLOR VARIABLES ===== */
+
+:root {
+    --cream: #F5EFE5;
+    --paper: #FFFCF6;
+    --beige: #E8DCCB;
+    --tan: #C6A98C;
+    --brown: #795B45;
+    --dark-brown: #35291F;
+    --muted: #88796A;
+    --olive: #85836B;
+
+    --heading-font: "Playfair Display", serif;
+    --body-font: "DM Sans", sans-serif;
+    --handwriting-font: "Caveat", cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--dark-brown);
+    font-family: var(--body-font);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* MODULE 1 — HOME AND PROFESSIONAL IDENTITY */
+
+.site-header {
+    padding: 16px 8%;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(245, 239, 229, 0.94);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(121, 91, 69, 0.10);
+}
+
+.navbar {
+    max-width: 1350px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--heading-font);
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: var(--brown);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--dark-brown);
+}
+
+.resume-link {
+    border: 1px solid var(--brown);
+    padding: 10px 18px;
+    border-radius: 4px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.resume-link:hover {
+    background: var(--brown);
+    color: var(--paper);
+}
+
+
+/* ===== 4. CENTERED HERO ===== */
+
+.hero {
+    max-width: 1100px;
+    min-height: 500px;
+    margin: auto;
+
+    padding: 30px 8% 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    width: 100%;
+    margin: auto;
+}
+
+
+.hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(48px, 7vw, 78px);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -2px;
+}
+
+.name-highlight {
+    color: var(--brown);
+    display: block;
+}
+
+.hero h2 {
+    margin-top: 16px;
+
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 22px auto 0;
+
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* ===== 6. HERO BUTTONS ===== */
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 32px;
+}
+
+.button-primary,
+.button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 14px 21px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.button-primary {
+    background: var(--dark-brown);
+    color: var(--paper);
+}
+
+.button-primary:hover {
+    background: var(--brown);
+    transform: translateY(-3px);
+}
+
+.button-secondary {
+    border: 1px solid var(--tan);
+    color: var(--dark-brown);
+}
+
+.button-secondary:hover {
+    background: var(--beige);
+}
+
+
+/* ===== 7. PERSONAL NOTE ===== */
+
+.personal-note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 35px;
+}
+
+.note-star {
+    color: var(--brown);
+    font-size: 22px;
+}
+
+.personal-note p {
+    font-family: var(--handwriting-font);
+    font-size: 19px;
+    color: var(--muted);
+}
+
+
+/* ==========================================
+   MODULE 2 — ABOUT ME
+========================================== */
+
+
+/* ===== 8. ABOUT SECTION ===== */
+
+.about-section {
+    max-width: 1190px;
+    margin: 35px auto 0;
+    padding: 70px 7% 100px;
+
+    border-top: 1px solid #DCCDBB;
+}
+
+
+/* ===== 9. SECTION HEADING ===== */
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-eyebrow {
+    color: var(--brown);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.section-eyebrow span {
+    margin-right: 10px;
+    color: var(--tan);
+}
+
+.about-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(40px, 5vw, 58px);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.about-heading h2 span {
+    color: var(--brown);
+}
+
+.about-handwriting {
+    font-family: var(--handwriting-font);
+    font-size: 21px;
+    color: var(--muted);
+    margin-top: 15px;
+}
+
+
+/* ===== 10. PERSONAL INTRODUCTION ===== */
+
+.about-introduction {
+    max-width: 780px;
+    margin: 0 auto 85px;
+    text-align: center;
+}
+
+.about-intro-label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--brown);
+
+    margin-bottom: 20px;
+}
+
+.small-star {
+    font-size: 19px;
+    color: var(--tan);
+}
+
+.about-introduction > p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 2;
+}
+
+
+/* ===== 11. ABOUT DETAILS ===== */
+
+.about-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+
+    padding: 40px 0;
+
+    border-top: 1px solid #DCCDBB;
+    border-bottom: 1px solid #DCCDBB;
+}
+
+.about-column {
+    padding-right: 20px;
+}
+
+.about-column:not(:last-child) {
+    border-right: 1px solid #DCCDBB;
+}
+
+.column-number {
+    display: block;
+
+    color: var(--brown);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 20px;
+}
+
+.about-column h3,
+.motivation-content h3,
+.experience-note h3 {
+    font-family: var(--heading-font);
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.column-description {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+
+    margin-top: 12px;
+}
+
+
+/* ===== 12. ABOUT LISTS ===== */
+
+.about-list {
+    list-style: none;
+    margin-top: 22px;
+}
+
+.about-list li {
+    position: relative;
+    padding-left: 17px;
+    margin-bottom: 15px;
+
+    color: var(--dark-brown);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.about-list li::before {
+    content: "✳";
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    color: var(--tan);
+    font-size: 10px;
+}
+
+.about-list strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.about-list li span {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+
+/* ===== 13. MOTIVATION AND EXPERIENCE ===== */
+
+.about-bottom {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 65px;
+
+    margin-top: 75px;
+    align-items: center;
+}
+
+.motivation-content p,
+.experience-note p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 17px;
+}
+
+.experience-note {
+    position: relative;
+
+    background: #EAE1D4;
+    padding: 32px;
+}
+
+.experience-star {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+
+    color: var(--brown);
+    font-size: 24px;
+}
+
+.experience-note h3 {
+    font-size: 22px;
+}
+
+.handwritten-signature {
+    display: block;
+
+    font-family: var(--handwriting-font);
+    font-size: 23px;
+    color: var(--brown);
+
+    margin-top: 20px;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+
+/* ===== TABLET ===== */
+
+@media (max-width: 850px) {
+
+    .hero {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .about-section {
+        padding: 65px 6%;
+    }
+
+    .about-details {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 40px;
+    }
+
+    .about-column:nth-child(2) {
+        border-right: none;
+    }
+
+    .about-column:last-child {
+        grid-column: 1 / -1;
+        border-top: 1px solid #DCCDBB;
+        padding-top: 30px;
+    }
+
+    .about-bottom {
+        gap: 35px;
+    }
+
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 750px) {
+
+    .site-header {
+        padding: 16px 6%;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .resume-link {
+        padding: 8px 11px;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 55px 7% 45px;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 9vw, 58px);
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 45px 7% 35px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .about-section {
+        margin-top: 25px;
+        padding: 55px 7%;
+    }
+
+    .about-introduction {
+        margin-bottom: 55px;
+    }
+
+    .about-introduction > p {
+        font-size: 13px;
+    }
+
+    .about-details {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-column,
+    .about-column:nth-child(2),
+    .about-column:last-child {
+        grid-column: auto;
+        border-right: none;
+        border-bottom: 1px solid #DCCDBB;
+        padding: 0 0 30px;
+    }
+
+    .about-column:last-child {
+        border-bottom: none;
+    }
+
+    .about-bottom {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin-top: 50px;
+    }
+
+}
