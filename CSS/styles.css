@@ -1598,6 +1598,52 @@ a {
     border-radius: 30px;
 }
 
+/* ===== INDIVIDUAL CASE STUDIES ===== */
+
+.case-study {
+    padding: 35px 0 25px;
+    border-bottom: 1px solid #DCCDBB;
+}
+
+.case-study-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 22px;
+}
+
+.case-study-number {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--brown);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.case-study-header h3 {
+    margin-bottom: 8px;
+    font-family: var(--heading-font);
+    font-size: 27px;
+    color: var(--dark-brown);
+}
+
+.case-study-header p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.project-status {
+    flex-shrink: 0;
+    padding: 7px 13px;
+    border: 1px solid #DCCDBB;
+    border-radius: 30px;
+    color: var(--brown);
+    font-size: 10px;
+    font-weight: 600;
+}
 
 /* EXPANDABLE SECTIONS */
 
