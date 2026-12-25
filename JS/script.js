@@ -90,3 +90,82 @@ contactForm.addEventListener("submit", async function (event) {
     submitButton.disabled = false;
     submitButton.textContent = "Send Message";
 });
+// ===== BACK TO TOP BUTTON =====
+
+const backToTop = document.getElementById("back-to-top");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        backToTop.classList.add("show");
+    } else {
+        backToTop.classList.remove("show");
+    }
+});
+
+backToTop.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+// ===== ACTIVE NAVIGATION LINK =====
+
+const sections = document.querySelectorAll("section[id]");
+const navLinks = document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", function () {
+    let currentSection = "";
+
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 150;
+        const sectionBottom = sectionTop + section.offsetHeight;
+
+        if (
+            window.scrollY >= sectionTop &&
+            window.scrollY < sectionBottom
+        ) {
+            currentSection = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === `#${currentSection}`) {
+            link.classList.add("active");
+        }
+    });
+});
+// ===== MOBILE NAVIGATION =====
+
+const menuToggle = document.getElementById("menu-toggle");
+const mobileNavLinks = document.getElementById("nav-links");
+
+menuToggle.addEventListener("click", function () {
+
+    mobileNavLinks.classList.toggle("show");
+
+    const isOpen = mobileNavLinks.classList.contains("show");
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+});
+
+// Close menu after clicking a navigation link
+
+mobileNavLinks.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", function () {
+        mobileNavLinks.classList.remove("show");
+        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+    });
+
+});
