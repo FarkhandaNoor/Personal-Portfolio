@@ -2076,6 +2076,7 @@ a {
 
 }
 
+
 /* ===== MODULE 10: LEARNING JOURNAL ===== */
 
 .journal-section {
@@ -2108,92 +2109,179 @@ a {
     line-height: 1.8;
 }
 
-/* JOURNAL ENTRIES */
-
 .journal-entries {
-    max-width: 850px;
+    max-width: 1050px;
     margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
 .journal-entry {
-    display: flex;
-    gap: 35px;
-    padding: 30px 0;
+    padding: 22px 20px;
     border-top: 1px solid #DCCDBB;
-}
-
-.journal-entry:last-child {
     border-bottom: 1px solid #DCCDBB;
 }
 
-/* ENTRY NUMBER */
-
 .journal-number {
-    flex-shrink: 0;
+    display: block;
+    margin-bottom: 18px;
     color: var(--tan);
     font-family: var(--heading-font);
-    font-size: 25px;
-}
-
-/* ENTRY CONTENT */
-
-.journal-content {
-    flex: 1;
-}
-
-.journal-category {
-    color: var(--olive);
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
+    font-size: 23px;
 }
 
 .journal-content h3 {
     margin: 12px 0;
     color: var(--dark-brown);
     font-family: var(--heading-font);
-    font-size: 23px;
+    font-size: 20px;
     font-weight: 600;
 }
 
 .journal-content p {
-    max-width: 650px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.journal-takeaway {
+    display: block;
+    margin-top: 15px;
+    color: var(--brown);
+    font-family: var(--handwriting-font);
+    font-size: 17px;
+}
+
+@media (max-width: 750px) {
+    .journal-entries {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* ===== MODULE 11: CONTACT ===== */
+
+.contact-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 55px 7% 85px;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.contact-heading h2 {
+    font-family: var(--heading-font);
+    font-size: 38px;
+    font-weight: 600;
+    margin-top: 18px;
+}
+
+.contact-heading h2 span {
+    color: var(--brown);
+}
+
+.contact-heading p {
+    max-width: 500px;
+    margin: 15px auto 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.contact-content {
+    max-width: 950px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.contact-intro {
+    padding-top: 15px;
+}
+
+.contact-intro h3 {
+    font-family: var(--heading-font);
+    font-size: 27px;
+    color: var(--dark-brown);
+    margin-bottom: 15px;
+}
+
+.contact-intro p {
     color: var(--muted);
     font-size: 13px;
     line-height: 1.9;
 }
 
-.journal-takeaway {
-    display: block;
-    margin-top: 18px;
-    color: var(--brown);
-    font-family: var(--handwriting-font);
-    font-size: 19px;
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
-/* RESPONSIVE */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
 
-@media (max-width: 600px) {
+.form-group label {
+    color: var(--dark-brown);
+    font-size: 12px;
+    font-weight: 600;
+}
 
-    .journal-section {
-        padding: 50px 7% 65px;
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    background: var(--paper);
+    border: 1px solid #DCCDBB;
+    border-radius: 3px;
+    outline: none;
+    font-family: var(--body-font);
+    font-size: 12px;
+    color: var(--dark-brown);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--brown);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.contact-button {
+    align-self: flex-start;
+    padding: 13px 25px;
+    background: var(--brown);
+    color: var(--paper);
+    border: none;
+    font-family: var(--body-font);
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background: var(--dark-brown);
+}
+
+.form-message {
+    font-size: 12px;
+    color: var(--brown);
+}
+
+@media (max-width: 700px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
     }
-
-    .journal-heading h2 {
-        font-size: 32px;
-    }
-
-    .journal-entry {
-        gap: 18px;
-        padding: 25px 0;
-    }
-
-    .journal-number {
-        font-size: 20px;
-    }
-
-    .journal-content h3 {
-        font-size: 20px;
-    }
-
 }
