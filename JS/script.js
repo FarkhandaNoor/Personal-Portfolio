@@ -66,7 +66,7 @@ contactForm.addEventListener("submit", async function (event) {
     submitButton.textContent = "Sending...";
 
     try {
-        const response = await fetch("http://localhost:3000/api/contact", {
+        const response = await fetch("https://personal-portfolio-server-lake-eight.vercel.app/api/contact", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -77,6 +77,7 @@ contactForm.addEventListener("submit", async function (event) {
         const result = await response.json();
 
         if (!response.ok) {
+            
             throw new Error(result.message);
         }
 
