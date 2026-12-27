@@ -947,6 +947,7 @@ a {
 }
 
 
+
 /* ==========================================
    15. SKILLS & COMPETENCIES
 ========================================== */
@@ -991,6 +992,7 @@ a {
     line-height: 1.8;
     text-align: center;
 }
+
 /* ===== SKILL ROWS ===== */
 
 .skills-content {
@@ -1001,12 +1003,9 @@ a {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 45px;
-
     padding: 35px 0;
-
     border-bottom: 1px solid #DCCDBB;
 }
-
 
 /* ===== CATEGORY LABELS ===== */
 
@@ -1017,32 +1016,54 @@ a {
     margin-top: 12px;
 }
 
-
 /* ===== SKILL LIST ===== */
 
 .skills-list {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 25px 30px;
+    align-items: stretch;
+    gap: 18px 20px;
 }
+
+/* SKILL PILL */
 
 .skill-item {
     display: inline-flex;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 5px;
+
     color: var(--dark-brown);
-    font-size: 13px;
-    font-weight: 600;
-    padding: 8px 15px;
+    padding: 10px 16px;
+
     border: 1px solid #DCCDBB;
-    border-radius: 30px;
-    transition: background 0.25s ease;
+    border-radius: 12px;
+
+    transition: background 0.25s ease, transform 0.25s ease;
 }
 
 .skill-item:hover {
     transform: translateY(-3px);
+    background: #FFFCF6;
 }
 
+/* SKILL NAME */
+
+.skill-name {
+    color: var(--dark-brown);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* PROFICIENCY LEVEL */
+
+.skill-level {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.5;
+}
 
 /* ===== RESPONSIVE DESIGN ===== */
 
@@ -1054,11 +1075,10 @@ a {
     }
 
     .skills-list {
-        gap: 20px;
+        gap: 16px;
     }
 
 }
-
 
 @media (max-width: 600px) {
 
@@ -1082,11 +1102,19 @@ a {
     }
 
     .skills-list {
-        gap: 18px 22px;
+        gap: 12px;
     }
 
     .skill-item {
-        font-size: 11px;
+        padding: 9px 12px;
+    }
+
+    .skill-name {
+        font-size: 12px;
+    }
+
+    .skill-level {
+        font-size: 9px;
     }
 
 }
